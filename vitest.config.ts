@@ -9,9 +9,18 @@ export default defineConfig({
         browser: {
             enabled: true,
             headless: true,
-            // use the installed Chrome, so no browser has to be downloaded
-            provider: playwright({ launchOptions: { channel: 'chrome' } }),
-            instances: [{ browser: 'chromium' }]
+            provider: playwright(),
+            instances: [
+                {
+                    browser: 'chromium',
+                    // use the installed Chrome, so it does not have to be downloaded
+                    provider: playwright({
+                        launchOptions: { channel: 'chrome' }
+                    })
+                },
+                { browser: 'firefox' },
+                { browser: 'webkit' }
+            ]
         }
     }
 });
