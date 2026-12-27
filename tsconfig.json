@@ -1,15 +1,18 @@
 {
     "compilerOptions": {
+        "target": "ES2020",
+        "module": "ES2020",
+        "moduleResolution": "Bundler",
+        "lib": ["ES2022", "DOM"],
         "strict": true,
         "noUncheckedIndexedAccess": true,
         "noPropertyAccessFromIndexSignature": true,
         "noFallthroughCasesInSwitch": true,
         "noImplicitReturns": true,
-        "types": [
-            "@vitest/browser/providers/playwright",
-            "@vitest/browser/matchers"
-        ]
+        "noUnusedLocals": true,
+        "skipLibCheck": true,
+        "noEmit": true
     },
-    "include": ["src"],
+    "include": ["src", "test", "*.config.ts"],
     "exclude": ["node_modules"]
 }

@@ -35,9 +35,10 @@
         "build": "tsdown",
         "lint": "eslint .",
         "fmt": "prettier --write .",
-        "test": "vitest run --browser=chrome",
-        "coverage": "vitest run --coverage --browser=chrome",
-        "prepublishOnly": "npm run build"
+        "test": "vitest run",
+        "coverage": "vitest run --coverage",
+        "prepublishOnly": "npm run build",
+        "type-check": "tsc --noEmit"
     },
     "keywords": [
         "utilities",
@@ -54,17 +55,17 @@
     "license": "MIT",
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@vitest/browser": "^3.0.5",
-        "@vitest/coverage-istanbul": "^3.0.5",
+        "@vitest/browser-playwright": "^5.1.2",
+        "@vitest/coverage-istanbul": "^5.1.2",
         "eslint": "^10.17.0",
         "eslint-config-prettier": "^10.2.0",
         "eslint-plugin-prettier": "^5.5.7",
         "jiti": "^2.7.0",
+        "playwright": "^1.66.1",
         "prettier": "^3.10.3",
         "tsdown": "^0.23.13",
-        "typescript": "^5.7.3",
+        "typescript": "^6.0.3",
         "typescript-eslint": "^8.77.0",
-        "vitest": "^3.0.5",
-        "webdriverio": "^9.8.0"
+        "vitest": "^5.1.2"
     }
 }
