@@ -4,10 +4,7 @@ import type { PhysicalDirection } from './index';
  * A physical axis. (`{from}-{to}`)
  */
 export type PhysicalAxis =
-    | 'left-right'
-    | 'top-bottom'
-    | 'right-left'
-    | 'bottom-top';
+    'left-right' | 'top-bottom' | 'right-left' | 'bottom-top';
 
 /**
  * Get start- and end-direction of a physical axis

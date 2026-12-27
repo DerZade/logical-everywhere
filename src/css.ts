@@ -54,10 +54,7 @@ export function toFlexWrap(val: string): CSSFlexWrap {
 
 /** CSS `flex-direction` property */
 export type CSSFlexDirection =
-    | 'row'
-    | 'row-reverse'
-    | 'column'
-    | 'column-reverse';
+    'row' | 'row-reverse' | 'column' | 'column-reverse';
 
 /**
  * Convert a string to concrete union of possible values of `flex-direction`.
